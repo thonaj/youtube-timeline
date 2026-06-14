@@ -1,0 +1,6 @@
+@YoutubeTimeline.Api_HostAddress = http://localhost:5183
+
+GET {{YoutubeTimeline.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,44 @@
+# --- Environment files (contain secrets) ---
+.env
+backend/.env
+frontend/.env
+
+# --- .NET ---
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.vs/
+*.DotSettings
+.DS_Store
+
+# --- Node ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+
+# --- Docker ---
+docker-data/
+
+# --- Database ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Logs ---
+logs/
+*.log
